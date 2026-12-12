@@ -232,12 +232,14 @@ namespace TodoServwerApp.Migrations
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Description")
+                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.Property<DateTime?>("FinishDate")
                         .HasColumnType("datetime2");
 
                     b.Property<string>("Title")
+                        .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
                     b.HasKey("Id");
@@ -248,28 +250,28 @@ namespace TodoServwerApp.Migrations
                         new
                         {
                             Id = 1,
-                            CreatedDate = new DateTime(2026, 12, 12, 16, 48, 13, 956, DateTimeKind.Local).AddTicks(1901),
+                            CreatedDate = new DateTime(2026, 12, 12, 22, 12, 14, 701, DateTimeKind.Local).AddTicks(399),
                             Description = "Описание задачи 1",
                             Title = "Задача 1"
                         },
                         new
                         {
                             Id = 2,
-                            CreatedDate = new DateTime(2026, 12, 12, 16, 48, 13, 956, DateTimeKind.Local).AddTicks(1924),
+                            CreatedDate = new DateTime(2026, 12, 12, 22, 12, 14, 701, DateTimeKind.Local).AddTicks(417),
                             Description = "Описание задачи 2",
                             Title = "Задача 2"
                         },
                         new
                         {
                             Id = 3,
-                            CreatedDate = new DateTime(2026, 12, 12, 16, 48, 13, 956, DateTimeKind.Local).AddTicks(1925),
+                            CreatedDate = new DateTime(2026, 12, 12, 22, 12, 14, 701, DateTimeKind.Local).AddTicks(418),
                             Description = "Описание задачи 3",
                             Title = "Задача 3"
                         },
                         new
                         {
                             Id = 4,
-                            CreatedDate = new DateTime(2026, 12, 12, 16, 48, 13, 956, DateTimeKind.Local).AddTicks(1926),
+                            CreatedDate = new DateTime(2026, 12, 12, 22, 12, 14, 701, DateTimeKind.Local).AddTicks(420),
                             Description = "Описание задачи 4",
                             Title = "Задача 4"
                         });
