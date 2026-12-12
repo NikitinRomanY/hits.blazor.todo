@@ -4,6 +4,8 @@ using Microsoft.EntityFrameworkCore;
 using TodoServwerApp.Components;
 using TodoServwerApp.Components.Account;
 using TodoServwerApp.Data;
+using TodoServwerApp.Data.Interfaces;
+using TodoServwerApp.Data.Services;
 
 namespace TodoServwerApp
 {
@@ -40,6 +42,7 @@ namespace TodoServwerApp
                 .AddDefaultTokenProviders();
 
             builder.Services.AddSingleton<IEmailSender<ApplicationUser>, IdentityNoOpEmailSender>();
+            builder.Services.AddScoped<IDataService, MemoryDataService>();
 
             var app = builder.Build();
 
